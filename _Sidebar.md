@@ -1,0 +1,6 @@
+- [Home](https://github.com/Siphils/Typecho-Theme-Aria/wiki/Home)  
+- [开始使用](https://github.com/Siphils/Typecho-Theme-Aria/wiki/开始使用)  
+  - [环境支持](https://github.com/Siphils/Typecho-Theme-Aria/wiki/开始使用#环境支持)  
+  - [安装启用](https://github.com/Siphils/Typecho-Theme-Aria/wiki/开始使用#安装启用)
+- [FAQ](https://github.com/Siphils/Typecho-Theme-Aria/wiki/FAQ)  
+- [更新日志](https://github.com/Siphils/Typecho-Theme-Aria/wiki/更新日志)  
