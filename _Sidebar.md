@@ -19,5 +19,7 @@
   - [打赏功能配置](https://github.com/Siphils/Typecho-Theme-Aria/wiki/后台设置#打赏功能配置)  
   - [自定义「一言」接口地址](https://github.com/Siphils/Typecho-Theme-Aria/wiki/后台设置#自定义一言接口地址)  
   - [开关设置](https://github.com/Siphils/Typecho-Theme-Aria/wiki/后台设置#开关设置)  
+## [独立页面](https://github.com/Siphils/Typecho-Theme-Aria/wiki/独立页面)  
+  - [归档页面](https://github.com/Siphils/Typecho-Theme-Aria/wiki/独立页面#归档页面)  
 ## [FAQ](https://github.com/Siphils/Typecho-Theme-Aria/wiki/FAQ)  
 ## [更新日志](https://github.com/Siphils/Typecho-Theme-Aria/wiki/更新日志)  
