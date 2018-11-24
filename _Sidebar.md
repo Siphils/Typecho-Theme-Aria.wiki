@@ -21,6 +21,7 @@
   - [开关设置](https://github.com/Siphils/Typecho-Theme-Aria/wiki/后台设置#开关设置)  
 ## [进阶使用](https://github.com/Siphils/Typecho-Theme-Aria/wiki/进阶使用)  
   - [链接盒子/友情链接](https://github.com/Siphils/Typecho-Theme-Aria/wiki/进阶使用#链接盒子友情链接)  
+  - [图标](https://github.com/Siphils/Typecho-Theme-Aria/wiki/进阶使用#图标)  
 ## [独立页面](https://github.com/Siphils/Typecho-Theme-Aria/wiki/独立页面)  
   - [归档页面](https://github.com/Siphils/Typecho-Theme-Aria/wiki/独立页面#归档页面)  
 ## [FAQ](https://github.com/Siphils/Typecho-Theme-Aria/wiki/FAQ)  
